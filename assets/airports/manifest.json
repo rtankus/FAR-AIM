@@ -1,14 +1,14 @@
 {
-  "version": "2026-11-18T17-46-35-374Z",
-  "builtAt": "2026-11-18T17:46:35.423Z",
-  "sha256": "855cc455f93b7fd6d3f0a4015d753547dfdedcfa23f50bb91c1ba7b717ee7cd8",
-  "sizeBytes": 27627520,
-  "airportCount": 25048,
-  "runwayCount": 22865,
+  "version": "2026-11-25T18-58-00-955Z",
+  "builtAt": "2026-11-25T18:58:01.003Z",
+  "sha256": "6ebc9ae02d3471305b34ff3f4808ce348a01d660e3be9c36eea6556bf6e13f84",
+  "sizeBytes": 27635712,
+  "airportCount": 25038,
+  "runwayCount": 22858,
   "procedureCount": 13637,
   "procedureLegCount": 198924,
   "chartCount": 18132,
   "navaidCount": 2804,
-  "frequencyCount": 13038,
+  "frequencyCount": 13037,
   "downloadUrl": "https://github.com/rtankus/FAR-AIM/releases/download/airports-latest/airports.db"
 }
